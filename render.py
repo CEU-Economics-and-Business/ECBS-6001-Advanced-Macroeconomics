@@ -1,5 +1,5 @@
 from jinja2 import Template
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from yaml import load, SafeLoader
 
 doc = DocxTemplate('syllabus-template.docx')
