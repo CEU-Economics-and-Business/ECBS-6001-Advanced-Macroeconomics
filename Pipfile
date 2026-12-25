@@ -6,7 +6,7 @@ verify_ssl = true
 [dev-packages]
 
 [packages]
-docxtpl = "*"
+docform = ">=1.1.0"
 jinja2 = "*"
 pyyaml = "*"
 jupyterlab = "*"
